@@ -1,0 +1,30 @@
+WEBSITE CONVERSION RATE ANALYSIS & PREDICTION
+
+PROJECT OVERVIEW
+The project investigates factors associated with website conversions and develops a logistic regression model to predict conversion outcomes.
+
+STATISTICAL ANALYSIS
+- Kruskal–Wallis test: No statistically significant differences in conversion-rate distributions were found across the five traffic sources (p = 0.0812).
+- Spearman correlation: All five engagement variables showed significant associations with conversion rate after Holm correction. Time on page (ρ = 0.323) and session duration (ρ = 0.266) showed the strongest positive associations.
+
+LOGISTIC REGRESSION
+Odds ratios were used to interpret predictor effects. Values above 1 indicate higher odds of conversion, while values below 1 indicate lower odds, holding other variables constant.
+
+MODEL PERFORMANCE
+- Training ROC-AUC: 0.9183
+- Test ROC-AUC: 0.8921
+- Test 95% confidence interval: 0.8285–0.9557
+
+The model demonstrated good discriminatory ability and reasonable generalisation to unseen data.
+
+THRESHOLD OPTIMISATION
+The classification threshold was adjusted from 0.50 to 0.85. At the revised threshold, test performance was:
+- Accuracy: 88.50%
+- Sensitivity: 89.25%
+- Specificity: 78.57%
+- Balanced Accuracy: 83.91%
+
+CONCLUSION
+Website engagement, particularly time on page and session duration, was positively associated with conversion. Logistic regression achieved good predictive discrimination, while threshold adjustment improved the balance between identifying converted and non-converted sessions.
+
+Note: The test dataset contained only 14 non-converted sessions, limiting the precision of performance estimates. Threshold selection should be based on validation data rather than the test set.
